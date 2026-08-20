@@ -30,7 +30,7 @@ func GetSupportedYears() ([]string, error) {
 			yearStr := strings.TrimSuffix(fileName, ".json")
 
 			// 驗證是否為有效的年份
-			if year, err := strconv.Atoi(yearStr); err == nil && year >= 1912 && year <= time.Now().Year() {
+			if year, err := strconv.Atoi(yearStr); err == nil && year >= 1912 {
 				years = append(years, yearStr)
 			}
 		}

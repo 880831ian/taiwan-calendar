@@ -28,7 +28,7 @@
    - `GET` `/taiwan-calendar/{year}/{month}/?isHoliday={true/false}`：取得指定年份+月份是否為假日的行事曆資料。
    - `GET` `/taiwan-calendar/{year}/{month}/{day}/?isHoliday={true/false}`：取得指定年份+月份+日是否為假日的行事曆資料。
 
-    其餘詳細說明請參考 [API 文件](https://api.pin-yi.me/taiwan-calendar/swagger/index.html)。
+   其餘詳細說明請參考 [API 文件](https://api.pin-yi.me/taiwan-calendar/swagger/index.html)。
 
 <br>
 
@@ -60,9 +60,9 @@
 
 由於中華民國政府行政機關辦公日曆表更新日期約為每年 6 月底更新下一年度的行事曆，因此本專案也會盡量於每年 6 月底更新下一年度的行事曆。
 
-**目前收納資料範圍為 2017 年至 2026 年，未來會持續更新。**
+**目前收納資料範圍為 2017 年至 2027 年，未來會持續更新。**
 
-(資料更新：2025/06/25 14:10)
+(資料更新：2026/08/20 13:51)
 
 <br>
 
